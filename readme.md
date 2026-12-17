@@ -33,24 +33,23 @@
 <h3 align="left" style="margin-top: 6px;">🛠 Language and tools</h3>
 
 ###
-<div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;">
-  <img src="https://skillicons.dev/icons?i=py" height="42" alt="python logo" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="42" alt="sql logo" />
-  <img src="https://skillicons.dev/icons?i=tensorflow" height="42" alt="tensorflow logo" />
-  <!-- skillicons.dev has no n8n icon, so this tile is self-hosted in the same style -->
-  <img src="assets/n8n.svg" height="42" alt="n8n logo" />
-  <img src="https://skillicons.dev/icons?i=r" height="42" alt="r logo" />
-  <img src="https://skillicons.dev/icons?i=figma" height="42" alt="figma logo" />
-  <img src="https://skillicons.dev/icons?i=git" height="42" alt="git logo" />
-  <img src="https://skillicons.dev/icons?i=postman" height="42" alt="postman logo" />
-  <img src="https://skillicons.dev/icons?i=docker" height="42" alt="docker logo" />
-  <img src="https://skillicons.dev/icons?i=cs" height="42" alt="csharp logo" />
-  <img src="https://skillicons.dev/icons?i=dotnet" height="42" alt="dotnet logo" />
-  <img src="https://skillicons.dev/icons?i=mongodb" height="42" alt="mongodb logo" />
-  <img src="https://skillicons.dev/icons?i=html" height="42" alt="html logo" />
-  <img src="https://skillicons.dev/icons?i=css" height="42" alt="css logo" />
-  <img src="https://skillicons.dev/icons?i=js" height="42" alt="javascript logo" />
-  <img src="https://skillicons.dev/icons?i=java" height="42" alt="java logo" />
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py" height="42" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=mysql" height="42" alt="MySQL" />
+  <img src="https://skillicons.dev/icons?i=r" height="42" alt="R" />
+  <img src="https://skillicons.dev/icons?i=tensorflow" height="42" alt="TensorFlow" />
+  <img src="assets/n8n.svg" height="42" alt="n8n" />
+  <img src="https://skillicons.dev/icons?i=git" height="42" alt="Git" />
+  <img src="https://skillicons.dev/icons?i=docker" height="42" alt="Docker" />
+  <img src="https://skillicons.dev/icons?i=mongodb" height="42" alt="MongoDB" />
+  <img src="https://skillicons.dev/icons?i=cs" height="42" alt="C#" />
+  <img src="https://skillicons.dev/icons?i=dotnet" height="42" alt=".NET" />
+  <img src="https://skillicons.dev/icons?i=js" height="42" alt="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=html" height="42" alt="HTML" />
+  <img src="https://skillicons.dev/icons?i=css" height="42" alt="CSS" />
+  <img src="https://skillicons.dev/icons?i=java" height="42" alt="Java" />
+  <img src="https://skillicons.dev/icons?i=postman" height="42" alt="Postman" />
+  <img src="https://skillicons.dev/icons?i=figma" height="42" alt="Figma" />
 </div>
 
 ###
